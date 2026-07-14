@@ -914,14 +914,14 @@
 <!-- EVENT / REGISTRATION -->
 <div class="event-strip" id="event">
   <div class="event-inner">
-    <p class="section-label">Nächste Edition · 9. Juli 2026</p>
+    <p class="section-label">Nächste Edition · 22. Juli 2026</p>
     <h2 class="section-title event-title">AI in <em>Cybersecurity.</em></h2>
     <p class="event-sub">Arms Race or Advantage?</p>
 
     <div class="meta-grid">
       <div class="meta-card">
         <div class="meta-label">🗓 Wann</div>
-        <div class="meta-value">Donnerstag, 9. Juli 2026<span>Einlass ab 17:00 Uhr</span></div>
+        <div class="meta-value">Mittwoch, 22. Juli 2026<span>Einlass ab 17:00 Uhr</span></div>
       </div>
       <div class="meta-card">
         <div class="meta-label">📍 Wo</div>
@@ -1000,9 +1000,9 @@
 <!-- CTA -->
 <section class="cta-section">
   <div class="cta-inner">
-    <p class="section-label">9. Juli 2026 · Candidplatz</p>
+    <p class="section-label">22. Juli 2026 · Candidplatz</p>
     <h2 class="section-title">Dabei sein.</h2>
-    <p class="cta-sub">Plätze sind begrenzt · Donnerstag, 9. Juli · ab 17:00 Uhr</p>
+    <p class="cta-sub">Plätze sind begrenzt · Mittwoch, 22. Juli · ab 17:00 Uhr</p>
     <a class="btn-primary" href="#event" style="font-size: 14px; padding: 1.2rem 3rem;">
       Jetzt anmelden
     </a>
@@ -1019,7 +1019,7 @@
   (function () {
     var EMAIL = "lisa@milkandhoneypr.com";
     var EVENT = "Candy Cyber Club – AI in Cybersecurity";
-    var DATE_LABEL = "Donnerstag, 9. Juli 2026";
+    var DATE_LABEL = "Mittwoch, 22. Juli 2026";
     var LOCATION = "Comedy For Friends, Candidplatz 9, München (3. Stock)";
 
     function val(id) { var el = document.getElementById(id); return el ? el.value.trim() : ""; }
@@ -1040,11 +1040,11 @@
       if (!name) { setMsg("Bitte gib deinen Namen an.", false); return; }
       if (!email || email.indexOf("@") === -1) { setMsg("Bitte gib eine gültige E-Mail-Adresse an.", false); return; }
 
-      var subject = "Anmeldung Candy Cyber Club – 9. Juli 2026";
+      var subject = "Anmeldung Candy Cyber Club – 22. Juli 2026";
       var lines = [
         "Hallo Lisa,",
         "",
-        "ich möchte mich für den Candy Cyber Club am 9. Juli 2026 anmelden.",
+        "ich möchte mich für den Candy Cyber Club am 22. Juli 2026 anmelden.",
         "",
         "Name: " + name,
         "E-Mail: " + email,
@@ -1069,16 +1069,16 @@
     }
 
     window.addToCalendar = function () {
-      // 9 July 2026, 17:00–22:30 local (CEST, UTC+2) -> 15:00–20:30 UTC
-      var start = new Date(Date.UTC(2026, 6, 9, 15, 0, 0));
-      var end = new Date(Date.UTC(2026, 6, 9, 20, 30, 0));
+      // 22 July 2026, 17:00–22:30 local (CEST, UTC+2) -> 15:00–20:30 UTC
+      var start = new Date(Date.UTC(2026, 6, 22, 15, 0, 0));
+      var end = new Date(Date.UTC(2026, 6, 22, 20, 30, 0));
       var ics = [
         "BEGIN:VCALENDAR",
         "VERSION:2.0",
         "PRODID:-//Milk & Honey PR//Candy Cyber Club//DE",
         "CALSCALE:GREGORIAN",
         "BEGIN:VEVENT",
-        "UID:ccc-2026-07-09@milkandhoneypr.com",
+        "UID:ccc-2026-07-22@milkandhoneypr.com",
         "DTSTAMP:" + icsDate(new Date()),
         "DTSTART:" + icsDate(start),
         "DTEND:" + icsDate(end),
@@ -1092,7 +1092,7 @@
       var url = URL.createObjectURL(blob);
       var a = document.createElement("a");
       a.href = url;
-      a.download = "CandyCyberClub_09-07-2026.ics";
+      a.download = "CandyCyberClub_22-07-2026.ics";
       document.body.appendChild(a);
       a.click();
       document.body.removeChild(a);
